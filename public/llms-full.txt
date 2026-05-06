@@ -2,13 +2,13 @@
 
 An immersive escape room experience set in the enchanting alleys of Zichron Yaakov, a historic Israeli moshava (colony). The brand name 'Secrets of the Colony' evokes mystery, history, and adventure, drawing on the unique old-world charm and atmosphere of one of Israel's most picturesque wine-country towns. The experience promises a magical, story-driven journey through hidden secrets of a legendary place.
 
-Source: https://-340e99bc.zappy5.app
+Source: https://example.com
 
 ---
 
 ## סודות המושבה — סודות המושבה
 
-URL: https://-340e99bc.zappy5.app
+URL: https://example.com
 Description: משחק בריחה אימרסיבי בלב זכרון יעקב ההיסטורית. סודות, מסתורין והרפתקאה בין סמטאות המושבה. הזמינו כרטיסים עוד היום וצאו למסע שלא תשכחו!
 
 סודות המושבה — סודות המושבה
@@ -545,7 +545,7 @@ Description: משחק בריחה אימרסיבי בלב זכרון יעקב ה�
 
 ## צללו אל תוך הסיפור — הכירו את החוויה — סודות המושבה
 
-URL: https://-340e99bc.zappy5.app/experience
+URL: https://example.com/experience
 Description: חוויה מרתקת ומלאת מסתורין בסמטאות זכרון יעקב. משחק בריחה בחוץ עם עלילה היסטורית עשירה שמושכת אתכם פנימה. גלו מה מחכה לכם מעבר לפינה!
 
 צללו אל תוך הסיפור — הכירו את החוויה — סודות המושבה
@@ -1041,7 +1041,7 @@ Description: חוויה מרתקת ומלאת מסתורין בסמטאות זכ
 
 ## הרפתקאה משפחתית שתאחד אתכם — סודות המושבה
 
-URL: https://-340e99bc.zappy5.app/groups-families
+URL: https://example.com/groups-families
 Description: מחפשים פעילות קבוצתית בלתי נשכחת? סודות המושבה מציעה חוויית בריחה מושלמת למשפחות, חברים וקבוצות. הזמינו עכשיו וצרו זיכרון שיישאר לתמיד!
 
 הרפתקאה משפחתית שתאחד אתכם — סודות המושבה
@@ -1496,7 +1496,7 @@ Description: מחפשים פעילות קבוצתית בלתי נשכחת? סו�
 
 ## מוכנים לחשוף את הסוד? דברו איתנו — סודות המושבה
 
-URL: https://-340e99bc.zappy5.app/contact
+URL: https://example.com/contact
 Description: צרו קשר עם צוות סודות המושבה לשאלות, הזמנות ופרטים נוספים. אנחנו כאן לעזור לכם לתכנן חוויית בריחה מושלמת בזכרון יעקב. נשמח לשמוע מכם!
 
 מוכנים לחשוף את הסוד? דברו איתנו — סודות המושבה
@@ -2001,7 +2001,7 @@ est. 1882
 
 ## מדיניות פרטיות
 
-URL: https://-340e99bc.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -2245,7 +2245,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-340e99bc.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -2498,7 +2498,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-340e99bc.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
