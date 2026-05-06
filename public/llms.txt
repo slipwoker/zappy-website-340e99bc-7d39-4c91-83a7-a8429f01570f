@@ -1,0 +1,81 @@
+# סודות המושבה — Generative Engine Optimization Map
+
+> An immersive escape room experience set in the enchanting alleys of Zichron Yaakov, a historic Israeli moshava (colony). The brand name 'Secrets of the Colony' evokes mystery, history, and adventure, drawing on the unique old-world charm and atmosphere of one of Israel's most picturesque wine-country towns. The experience promises a magical, story-driven journey through hidden secrets of a legendary place.
+
+---
+
+## Pages
+
+### בית
+https://-340e99bc.zappy5.app
+משחק בריחה אימרסיבי בלב זכרון יעקב ההיסטורית. סודות, מסתורין והרפתקאה בין סמטאות המושבה. הזמינו כרטיסים עוד היום וצאו למסע שלא תשכחו!
+
+### החוויה
+https://-340e99bc.zappy5.app/experience
+חוויה מרתקת ומלאת מסתורין בסמטאות זכרון יעקב. משחק בריחה בחוץ עם עלילה היסטורית עשירה שמושכת אתכם פנימה. גלו מה מחכה לכם מעבר לפינה!
+
+### קבוצות ומשפחות
+https://-340e99bc.zappy5.app/groups-families
+מחפשים פעילות קבוצתית בלתי נשכחת? סודות המושבה מציעה חוויית בריחה מושלמת למשפחות, חברים וקבוצות. הזמינו עכשיו וצרו זיכרון שיישאר לתמיד!
+
+### צור קשר
+https://-340e99bc.zappy5.app/contact
+צרו קשר עם צוות סודות המושבה לשאלות, הזמנות ופרטים נוספים. אנחנו כאן לעזור לכם לתכנן חוויית בריחה מושלמת בזכרון יעקב. נשמח לשמוע מכם!
+
+## Legal & Policy
+
+### Privacy Policy
+https://-340e99bc.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-340e99bc.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-340e99bc.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://-340e99bc.zappy5.app/contact
+- Endpoint: https://-340e99bc.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text, required)
+  - `email` (email, required)
+  - `phone` (tel)
+  - `message` (textarea, required)
+  - `privacy_consent` (checkbox, required)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About סודות המושבה
+An immersive escape room experience set in the enchanting alleys of Zichron Yaakov, a historic Israeli moshava (colony). The brand name 'Secrets of the Colony' evokes mystery, history, and adventure, drawing on the unique old-world charm and atmosphere of one of Israel's most picturesque wine-country towns. The experience promises a magical, story-driven journey through hidden secrets of a legendary place.
+
+## Services/Products
+- משחק בריחה בסמטאות זכרון יעקב
+
+## Target Audience
+- מחפשי הרפתקאות
+- משפחות המחפשות זמן איכות
+- צוותים ארגוניים לבניית צוות
+
+## Industry
+בידור ופנאי
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-340e99bc.zappy5.app/sitemap.xml
+- Robots: https://-340e99bc.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-340e99bc.zappy5.app/llms-full.txt
